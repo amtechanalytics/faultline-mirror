@@ -1,0 +1,12 @@
+stage,model,arm,cells,ok,parse_fail,prose_before_object,prose_rate,replies_with_path_named_model
+impact,claude-haiku-5-5,main,664,659,5,0,0.0000,0
+impact,claude-haiku-5-5,rep,50,50,0,0,0.0000,0
+impact,claude-sonnet-5-5,main,664,664,0,97,0.1461,0
+impact,gpt-6.1-sol,main,664,663,1,0,0.0000,0
+impact,openai/gpt-oss-120b,main,664,660,4,0,0.0000,0
+maintain,claude-sonnet-5-5,plain,120,120,0,8,0.0667,0
+maintain,claude-sonnet-5-5,report,120,120,0,3,0.0250,0
+maintain,gpt-6.1-sol,plain,120,120,0,0,0.0000,0
+maintain,gpt-6.1-sol,report,120,120,0,0,0.0000,0
+maintain,openai/gpt-oss-120b,plain,120,114,6,0,0.0000,0
+maintain,openai/gpt-oss-120b,report,120,114,6,0,0.0000,0

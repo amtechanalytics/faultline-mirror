@@ -1,0 +1,27 @@
+{
+  "events": 664,
+  "heldout_events": 491,
+  "maintainer_cells": 720,
+  "mean_f1": {
+    "closure": 0.3267,
+    "col_lineage": 0.514,
+    "faultline": 0.9228,
+    "faultline_nobi": 0.8967,
+    "faultline_nostar": 0.9162,
+    "llm:claude-haiku-5-5": 0.8779,
+    "llm:claude-sonnet-5-5": 0.9281,
+    "llm:gpt-6.1-sol": 0.8861,
+    "llm:openai/gpt-oss-120b": 0.6266,
+    "llm_rep:claude-haiku-5-5": 0.8454,
+    "name_match": 0.4438
+  },
+  "noop_elements_changed": 0,
+  "typed_f1_heldout": {
+    "col_lineage": 0.3718,
+    "faultline": 0.9087,
+    "llm:claude-haiku-5-5": 0.8818,
+    "llm:claude-sonnet-5-5": 0.9304,
+    "llm:gpt-6.1-sol": 0.8815,
+    "llm:openai/gpt-oss-120b": 0.5968
+  }
+}

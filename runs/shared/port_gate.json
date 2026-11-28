@@ -1,0 +1,275 @@
+{
+  "build_failed": [
+    {
+      "reason": "27 of 47 models build on PostgreSQL (57%), 5 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_amazon_ads"
+    },
+    {
+      "reason": "16 of 36 models build on PostgreSQL (44%), 2 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_asana"
+    },
+    {
+      "reason": "9 of 28 models build on PostgreSQL (32%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_customer360"
+    },
+    {
+      "reason": "27 of 29 models build on PostgreSQL (93%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_hubspot"
+    },
+    {
+      "reason": "29 of 49 models build on PostgreSQL (59%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_jira"
+    },
+    {
+      "reason": "2 of 18 models build on PostgreSQL (11%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_klaviyo"
+    },
+    {
+      "reason": "48 of 79 models build on PostgreSQL (61%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_netsuite2"
+    },
+    {
+      "reason": "36 of 42 models build on PostgreSQL (86%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_pendo"
+    },
+    {
+      "reason": "21 of 36 models build on PostgreSQL (58%), 1 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_qualtrics"
+    },
+    {
+      "reason": "17 of 29 models build on PostgreSQL (59%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_quickbooks"
+    },
+    {
+      "reason": "13 of 26 models build on PostgreSQL (50%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_recharge"
+    },
+    {
+      "reason": "2 of 22 models build on PostgreSQL (9%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_tiktok_ads"
+    },
+    {
+      "reason": "21 of 34 models build on PostgreSQL (62%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_workday"
+    },
+    {
+      "reason": "0 of 13 models build on PostgreSQL (0%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_youtube"
+    },
+    {
+      "reason": "15 of 46 models build on PostgreSQL (33%), 0 marts (needs >= 60% and >= 1 mart)",
+      "warehouse": "dacomp_zuora"
+    }
+  ],
+  "dacomp": [
+    {
+      "path": "dacomp-de-evol-001",
+      "ported": true,
+      "project": "lever",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-003",
+      "ported": true,
+      "project": "pendo",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-005",
+      "ported": true,
+      "project": "customer360",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-007",
+      "ported": true,
+      "project": "salesforce",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-011",
+      "ported": true,
+      "project": "google_ads",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-013",
+      "ported": true,
+      "project": "amazon_ads",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-015",
+      "ported": true,
+      "project": "google_play",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-017",
+      "ported": true,
+      "project": "asana",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-021",
+      "ported": true,
+      "project": "hubspot",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-023",
+      "ported": true,
+      "project": "jira",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-025",
+      "ported": false,
+      "project": "dacomp-de-evol-025",
+      "reason": "no model listed in config/layer_dependencies.yaml has a SQL file"
+    },
+    {
+      "path": "dacomp-de-evol-026",
+      "ported": false,
+      "project": "dacomp-de-evol-026",
+      "reason": "no model listed in config/layer_dependencies.yaml has a SQL file"
+    },
+    {
+      "path": "dacomp-de-evol-027",
+      "ported": true,
+      "project": "netsuite2",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-029",
+      "ported": true,
+      "project": "qualtrics",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-030",
+      "ported": true,
+      "project": "quickbooks",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-031",
+      "ported": true,
+      "project": "workday",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-032",
+      "ported": true,
+      "project": "greenhouse",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-033",
+      "ported": true,
+      "project": "apple_store",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-035",
+      "ported": true,
+      "project": "intercom",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-037",
+      "ported": true,
+      "project": "klaviyo",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-039",
+      "ported": true,
+      "project": "recharge",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-041",
+      "ported": true,
+      "project": "social_media",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-043",
+      "ported": true,
+      "project": "tiktok_ads",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-045",
+      "ported": true,
+      "project": "twilio",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-046",
+      "ported": true,
+      "project": "twitter_ads",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-047",
+      "ported": true,
+      "project": "xero",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-048",
+      "ported": true,
+      "project": "youtube",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-049",
+      "ported": true,
+      "project": "zendesk",
+      "reason": ""
+    },
+    {
+      "path": "dacomp-de-evol-050",
+      "ported": true,
+      "project": "zuora",
+      "reason": ""
+    }
+  ],
+  "decided": "held-out candidates: jaffle + 27 DAComp-DE pipelines in seeded draw order; at most 6 enter (build half of the gate in build_failed / entered)",
+  "entered": [
+    {
+      "reason": "39 of 51 models build (5 marts); 23 providers; excluded: app_reporting__app_health_monitoring_report, app_reporting__channel_effectiveness_report, app_reporting__country_report, app_reporting__os_version_report, app_reporting__user_value_segmentation_report, int_app_health_metrics, int_channel_perfo",
+      "warehouse": "dacomp_google_play"
+    },
+    {
+      "reason": "45 of 52 models build (3 marts); 31 providers; excluded: greenhouse__application_enhanced, greenhouse__application_history, greenhouse__interview_enhanced, greenhouse__interview_scorecard_detail, greenhouse__job_enhanced, greenhouse__talent_pipeline_simplified, int_greenhouse__application_info",
+      "warehouse": "dacomp_greenhouse"
+    },
+    {
+      "reason": "23 of 26 models build (3 marts); 10 providers; excluded: int_intercom__conversation_string_aggregates, intercom__company_metrics, intercom__conversation_enhanced",
+      "warehouse": "dacomp_intercom"
+    },
+    {
+      "reason": "51 of 54 models build (10 marts); 24 providers; excluded: lever__candidate_experience_insights, lever__departmental_hiring_trends, lever__hiring_manager_scorecard",
+      "warehouse": "dacomp_lever"
+    },
+    {
+      "reason": "16 of 16 models build (3 marts); 8 providers; excluded: ",
+      "warehouse": "dacomp_twilio"
+    },
+    {
+      "reason": "33 of 33 models build (3 marts); 19 providers; excluded: ",
+      "warehouse": "dacomp_zendesk"
+    }
+  ],
+  "jaffle": [
+    {
+      "path": ".",
+      "ported": true,
+      "project": "jaffle_shop",
+      "reason": ""
+    }
+  ]
+}

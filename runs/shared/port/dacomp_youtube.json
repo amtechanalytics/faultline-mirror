@@ -1,0 +1,33 @@
+{
+  "errors": {
+    "int_youtube__age_pivot": "upstream failed",
+    "int_youtube__channel_basic": "upstream failed",
+    "int_youtube__channel_demographics": "upstream failed",
+    "int_youtube__gender_pivot": "upstream failed",
+    "int_youtube__video": "upstream failed",
+    "stg_youtube__channel_basic": "relation \"raw.channel_basic_a_2\" does not exist",
+    "stg_youtube__channel_demographics": "relation \"raw.channel_demographics_a_1\" does not exist",
+    "stg_youtube__video": "column \"content_details_region_restriction_allowed\" does not exist",
+    "youtube__age_demographics_pivot": "upstream failed",
+    "youtube__demographics_report": "upstream failed",
+    "youtube__gender_demographics_pivot": "upstream failed",
+    "youtube__video_metadata": "upstream failed",
+    "youtube__video_report": "upstream failed"
+  },
+  "raw_errors": {},
+  "status": {
+    "int_youtube__age_pivot": "skipped",
+    "int_youtube__channel_basic": "skipped",
+    "int_youtube__channel_demographics": "skipped",
+    "int_youtube__gender_pivot": "skipped",
+    "int_youtube__video": "skipped",
+    "stg_youtube__channel_basic": "error",
+    "stg_youtube__channel_demographics": "error",
+    "stg_youtube__video": "error",
+    "youtube__age_demographics_pivot": "skipped",
+    "youtube__demographics_report": "skipped",
+    "youtube__gender_demographics_pivot": "skipped",
+    "youtube__video_metadata": "skipped",
+    "youtube__video_report": "skipped"
+  }
+}

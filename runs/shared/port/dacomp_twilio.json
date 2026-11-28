@@ -1,0 +1,22 @@
+{
+  "errors": {},
+  "raw_errors": {},
+  "status": {
+    "int_twilio__account_latest": "ok",
+    "int_twilio__account_metrics": "ok",
+    "int_twilio__messages": "ok",
+    "int_twilio__messaging_service": "ok",
+    "int_twilio__usage_record_daily": "ok",
+    "stg_twilio__account_history": "ok",
+    "stg_twilio__address": "ok",
+    "stg_twilio__call": "ok",
+    "stg_twilio__incoming_phone_number": "ok",
+    "stg_twilio__message": "ok",
+    "stg_twilio__messaging_service": "ok",
+    "stg_twilio__outgoing_caller_id": "ok",
+    "stg_twilio__usage_record": "ok",
+    "twilio__account_overview": "ok",
+    "twilio__message_enhanced": "ok",
+    "twilio__number_overview": "ok"
+  }
+}

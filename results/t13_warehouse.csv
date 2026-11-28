@@ -1,0 +1,6 @@
+comparator,warehouses,faultline_wins,mean_warehouse_delta,cluster_ci_lo,cluster_ci_hi,sign_test_p,per_warehouse_delta
+col_lineage,7,7,0.4029,0.2965,0.5067,0.0156,dacomp_google_play=0.191; dacomp_greenhouse=0.518; dacomp_intercom=0.597; dacomp_lever=0.377; dacomp_twilio=0.289; dacomp_zendesk=0.518; jaffle=0.330
+llm:claude-sonnet-5-5,7,3,-0.0126,-0.0462,0.0226,1.0000,dacomp_google_play=-0.006; dacomp_greenhouse=-0.064; dacomp_intercom=-0.072; dacomp_lever=0.072; dacomp_twilio=-0.032; dacomp_zendesk=0.005; jaffle=0.008
+llm:gpt-6.1-sol,7,5,0.0342,0.0009,0.0678,0.4531,dacomp_google_play=0.044; dacomp_greenhouse=-0.007; dacomp_intercom=-0.037; dacomp_lever=0.114; dacomp_twilio=0.054; dacomp_zendesk=0.050; jaffle=0.021
+llm:claude-haiku-5-5,7,5,0.0340,0.0061,0.0680,0.4531,dacomp_google_play=0.056; dacomp_greenhouse=-0.000; dacomp_intercom=-0.019; dacomp_lever=0.119; dacomp_twilio=0.037; dacomp_zendesk=0.028; jaffle=0.017
+llm:openai/gpt-oss-120b,7,7,0.2946,0.2222,0.3996,0.0156,dacomp_google_play=0.303; dacomp_greenhouse=0.376; dacomp_intercom=0.173; dacomp_lever=0.551; dacomp_twilio=0.241; dacomp_zendesk=0.286; jaffle=0.133

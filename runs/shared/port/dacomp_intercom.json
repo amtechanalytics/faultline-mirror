@@ -1,0 +1,36 @@
+{
+  "errors": {
+    "int_intercom__conversation_string_aggregates": "function string_agg(bigint, unknown) does not exist",
+    "intercom__company_metrics": "function quantile_cont(numeric, numeric) does not exist",
+    "intercom__conversation_enhanced": "upstream failed"
+  },
+  "raw_errors": {},
+  "status": {
+    "int_intercom__company_history": "ok",
+    "int_intercom__company_tags_aggregate": "ok",
+    "int_intercom__contact_company_history": "ok",
+    "int_intercom__contact_company_names": "ok",
+    "int_intercom__contact_latest": "ok",
+    "int_intercom__contact_tags_aggregate": "ok",
+    "int_intercom__conversation_part_aggregates": "ok",
+    "int_intercom__conversation_part_events": "ok",
+    "int_intercom__conversation_string_aggregates": "error",
+    "int_intercom__conversation_tags_aggregate": "ok",
+    "int_intercom__latest_conversation": "ok",
+    "intercom__company_enhanced": "ok",
+    "intercom__company_metrics": "error",
+    "intercom__contact_enhanced": "ok",
+    "intercom__conversation_enhanced": "skipped",
+    "intercom__conversation_metrics": "ok",
+    "stg_intercom__company_history": "ok",
+    "stg_intercom__company_tag_history": "ok",
+    "stg_intercom__contact_company_history": "ok",
+    "stg_intercom__contact_history": "ok",
+    "stg_intercom__contact_tag_history": "ok",
+    "stg_intercom__conversation_contact_history": "ok",
+    "stg_intercom__conversation_history": "ok",
+    "stg_intercom__conversation_part_history": "ok",
+    "stg_intercom__conversation_tag_history": "ok",
+    "stg_intercom__tag": "ok"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "events": 664,
+  "heldout_events": 491,
+  "maintainer_cells": 720,
+  "mean_f1": {
+    "closure": 0.329,
+    "col_lineage": 0.4863,
+    "faultline": 0.8919,
+    "faultline_nobi": 0.8658,
+    "faultline_nostar": 0.8853,
+    "llm:claude-haiku-5-5": 0.8501,
+    "llm:claude-sonnet-5-5": 0.8994,
+    "llm:gpt-6.1-sol": 0.8583,
+    "llm:openai/gpt-oss-120b": 0.6024,
+    "llm_rep:claude-haiku-5-5": 0.8187,
+    "name_match": 0.4225
+  }
+}

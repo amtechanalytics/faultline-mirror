@@ -1,0 +1,38 @@
+{
+  "errors": {
+    "int_hubspot__email_aggregate_status_change": "upstream failed",
+    "stg_hubspot__email_event_status_change": "cannot cast type bigint to boolean"
+  },
+  "raw_errors": {},
+  "status": {
+    "int_hubspot__contact_lifecycle_metrics": "ok",
+    "int_hubspot__contact_merge_adjust": "ok",
+    "int_hubspot__deal_performance_metrics": "ok",
+    "int_hubspot__deals_enhanced": "ok",
+    "int_hubspot__email_aggregate_status_change": "skipped",
+    "int_hubspot__email_event_aggregates": "ok",
+    "int_hubspot__email_marketing_attribution": "ok",
+    "int_hubspot__owner_performance_metrics": "ok",
+    "int_hubspot__owners_enhanced": "ok",
+    "stg_hubspot__company": "ok",
+    "stg_hubspot__contact": "ok",
+    "stg_hubspot__deal": "ok",
+    "stg_hubspot__deal_contact": "ok",
+    "stg_hubspot__deal_pipeline": "ok",
+    "stg_hubspot__deal_pipeline_stage": "ok",
+    "stg_hubspot__email_event": "ok",
+    "stg_hubspot__email_event_click": "ok",
+    "stg_hubspot__email_event_open": "ok",
+    "stg_hubspot__email_event_sent": "ok",
+    "stg_hubspot__email_event_status_change": "error",
+    "stg_hubspot__engagement": "ok",
+    "stg_hubspot__engagement_email": "ok",
+    "stg_hubspot__form": "ok",
+    "stg_hubspot__owner": "ok",
+    "stg_hubspot__ticket": "ok",
+    "stg_hubspot__ticket_company": "ok",
+    "stg_hubspot__ticket_contact": "ok",
+    "stg_hubspot__ticket_pipeline": "ok",
+    "stg_hubspot__ticket_pipeline_stage": "ok"
+  }
+}

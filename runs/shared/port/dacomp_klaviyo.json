@@ -1,0 +1,41 @@
+{
+  "errors": {
+    "int_klaviyo__campaign_flow_metrics": "function json_extract_string(text, unknown) does not exist",
+    "int_klaviyo__campaigns_enriched": "upstream failed",
+    "int_klaviyo__event_attribution": "function json_extract_string(text, unknown) does not exist",
+    "int_klaviyo__events": "upstream failed",
+    "int_klaviyo__flows_enriched": "upstream failed",
+    "int_klaviyo__person_campaign_flow": "function json_extract_string(text, unknown) does not exist",
+    "int_klaviyo__persons_enriched": "upstream failed",
+    "klaviyo__campaigns": "upstream failed",
+    "klaviyo__events": "upstream failed",
+    "klaviyo__flows": "upstream failed",
+    "klaviyo__person_campaign_flow": "upstream failed",
+    "klaviyo__persons": "upstream failed",
+    "stg_klaviyo__campaign": "column \"id\" does not exist",
+    "stg_klaviyo__flow": "column \"id\" does not exist",
+    "stg_klaviyo__metric": "column \"id\" does not exist",
+    "stg_klaviyo__person": "column \"id\" does not exist"
+  },
+  "raw_errors": {},
+  "status": {
+    "int_klaviyo__campaign_flow_metrics": "error",
+    "int_klaviyo__campaigns_enriched": "skipped",
+    "int_klaviyo__event_attribution": "error",
+    "int_klaviyo__events": "skipped",
+    "int_klaviyo__flows_enriched": "skipped",
+    "int_klaviyo__person_campaign_flow": "error",
+    "int_klaviyo__person_metrics": "ok",
+    "int_klaviyo__persons_enriched": "skipped",
+    "klaviyo__campaigns": "skipped",
+    "klaviyo__events": "skipped",
+    "klaviyo__flows": "skipped",
+    "klaviyo__person_campaign_flow": "skipped",
+    "klaviyo__persons": "skipped",
+    "stg_klaviyo__campaign": "error",
+    "stg_klaviyo__event": "ok",
+    "stg_klaviyo__flow": "error",
+    "stg_klaviyo__metric": "error",
+    "stg_klaviyo__person": "error"
+  }
+}

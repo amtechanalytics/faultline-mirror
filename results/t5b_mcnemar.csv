@@ -1,0 +1,4 @@
+model,n_pairs,bypass_plain_only,bypass_report_only,mcnemar_p,holm_p
+claude-sonnet-5-5,120,0,0,1.0000,1.0000
+gpt-6.1-sol,120,0,0,1.0000,1.0000
+openai/gpt-oss-120b,120,0,1,1.0000,1.0000

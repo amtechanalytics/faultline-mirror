@@ -1,0 +1,4 @@
+practice,n_name_creating,exposed_name_creating,rate_name_creating,n_in_place,exposed_in_place,rate_in_place,fisher_p
+P0,223,60,0.2691,441,170,0.3855,0.0033
+P1,223,2,0.0090,441,0,0.0000,0.1125
+P2,223,0,0.0000,441,0,0.0000,1.0000
