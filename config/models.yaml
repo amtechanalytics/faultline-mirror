@@ -1,0 +1,41 @@
+# Exact model ids only. Sampling parameters (temperature, top_p) are not allowed: vendor default.
+# accessed: the date the id, availability and price were checked (vendor model and pricing pages, 9 Nov 2026).
+# max_output_tokens: generous, because adaptive thinking on these models bills as output and counts against it.
+# tpm_budget / rpm_budget: ~70% of the account limits (Groq: raised limits 250K TPM / 1K RPM -> 175K / 700).
+models:
+  - id: claude-haiku-5-5
+    provider: anthropic
+    max_output_tokens: 16000
+    context_tokens: 200000
+    concurrency: 8
+    tpm_budget: 0
+    batch: true
+    batch_size: 1000
+    accessed: "2026-11-09"
+  - id: claude-sonnet-5-5
+    provider: anthropic
+    max_output_tokens: 20000
+    context_tokens: 200000
+    concurrency: 6
+    tpm_budget: 0
+    batch: true
+    batch_size: 1000
+    accessed: "2026-11-09"
+  - id: gpt-6.1-sol
+    provider: openai
+    max_output_tokens: 20000
+    context_tokens: 200000
+    concurrency: 6
+    tpm_budget: 0
+    batch: false                # v7 (run 5): live calls; a batch waited hours with 0 done while compute ran
+    batch_size: 1000
+    accessed: "2026-11-09"
+  - id: openai/gpt-oss-120b
+    provider: groq
+    max_output_tokens: 16000
+    context_tokens: 131072
+    concurrency: 8
+    tpm_budget: 175000
+    rpm_budget: 700
+    batch: false
+    accessed: "2026-11-09"

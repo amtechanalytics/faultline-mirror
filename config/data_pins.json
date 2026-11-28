@@ -1,0 +1,175 @@
+{
+  "pins": [
+    {
+      "name": "tlc_yellow",
+      "record": "NYC TLC trip record data, yellow taxi trips, January 2025 (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)",
+      "title": "yellow_tripdata_2025-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+      "file": "yellow_tripdata_2025-01.parquet",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "note": "sha256 locked on the first verified download (host publishes no checksum); parquet columns checked by pilot/test_D07_parquet.py",
+      "licence": "NYC.gov Terms of Use (public trip records; no explicit licence; pinned by URL, not re-hosted)"
+    },
+    {
+      "name": "tlc_green",
+      "record": "NYC TLC trip record data, green taxi trips, January 2025 (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)",
+      "title": "green_tripdata_2025-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2025-01.parquet",
+      "file": "green_tripdata_2025-01.parquet",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "note": "sha256 locked on the first verified download (host publishes no checksum); parquet columns checked by pilot/test_D07_parquet.py",
+      "licence": "NYC.gov Terms of Use (public trip records; no explicit licence; pinned by URL, not re-hosted)"
+    },
+    {
+      "name": "tlc_fhv",
+      "record": "NYC TLC trip record data, fhv for-hire vehicle trips, January 2025 (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)",
+      "title": "fhv_tripdata_2025-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhv_tripdata_2025-01.parquet",
+      "file": "fhv_tripdata_2025-01.parquet",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "note": "sha256 locked on the first verified download (host publishes no checksum); parquet columns checked by pilot/test_D07_parquet.py",
+      "licence": "NYC.gov Terms of Use (public trip records; no explicit licence; pinned by URL, not re-hosted)"
+    },
+    {
+      "name": "tlc_fhvhv",
+      "record": "NYC TLC trip record data, fhvhv for-hire vehicle trips, January 2025 (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)",
+      "title": "fhvhv_tripdata_2025-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2025-01.parquet",
+      "file": "fhvhv_tripdata_2025-01.parquet",
+      "format": "binary",
+      "min_rows": 1,
+      "columns": [],
+      "note": "sha256 locked on the first verified download (host publishes no checksum); parquet columns checked by pilot/test_D07_parquet.py",
+      "licence": "NYC.gov Terms of Use (public trip records; no explicit licence; pinned by URL, not re-hosted)"
+    },
+    {
+      "name": "tlc_zones",
+      "record": "NYC TLC taxi zone lookup table (https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)",
+      "title": "taxi_zone_lookup.csv",
+      "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+      "file": "taxi_zone_lookup.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "min_rows": 265,
+      "expected_rows": 265,
+      "columns": [
+        "LocationID",
+        "Borough",
+        "Zone",
+        "service_zone"
+      ],
+      "unique_key": "LocationID",
+      "licence": "NYC.gov Terms of Use (public trip records; no explicit licence; pinned by URL, not re-hosted)"
+    },
+    {
+      "name": "cms_il",
+      "record": "data.cms.gov dataset version 92396110-2aed-4d63-a6a2-5d6207d46a29 (Medicare Physician & Other Practitioners - by Provider and Service), state IL, first 5000 rows",
+      "title": "Medicare Physician & Other Practitioners by Provider and Service, IL slice",
+      "url": "https://data.cms.gov/data-api/v1/dataset/92396110-2aed-4d63-a6a2-5d6207d46a29/data?filter%5BRndrng_Prvdr_State_Abrvtn%5D=IL&size=5000&offset=0",
+      "file": "cms_il.json",
+      "format": "json",
+      "encoding": "utf-8",
+      "min_rows": 5000,
+      "expected_rows": 5000,
+      "columns": [
+        "Rndrng_NPI",
+        "Rndrng_Prvdr_Last_Org_Name",
+        "Rndrng_Prvdr_State_Abrvtn",
+        "Rndrng_Prvdr_Type",
+        "HCPCS_Cd",
+        "Place_Of_Srvc",
+        "Tot_Srvcs",
+        "Avg_Mdcr_Pymt_Amt"
+      ],
+      "note": "sha256 locked on the first verified download",
+      "licence": "U.S. Government work (CMS public use file); HCPCS_Desc (AMA CPT text) dropped before use"
+    },
+    {
+      "name": "cms_tx",
+      "record": "data.cms.gov dataset version 92396110-2aed-4d63-a6a2-5d6207d46a29 (Medicare Physician & Other Practitioners - by Provider and Service), state TX, first 5000 rows",
+      "title": "Medicare Physician & Other Practitioners by Provider and Service, TX slice",
+      "url": "https://data.cms.gov/data-api/v1/dataset/92396110-2aed-4d63-a6a2-5d6207d46a29/data?filter%5BRndrng_Prvdr_State_Abrvtn%5D=TX&size=5000&offset=0",
+      "file": "cms_tx.json",
+      "format": "json",
+      "encoding": "utf-8",
+      "min_rows": 5000,
+      "expected_rows": 5000,
+      "columns": [
+        "Rndrng_NPI",
+        "Rndrng_Prvdr_Last_Org_Name",
+        "Rndrng_Prvdr_State_Abrvtn",
+        "Rndrng_Prvdr_Type",
+        "HCPCS_Cd",
+        "Place_Of_Srvc",
+        "Tot_Srvcs",
+        "Avg_Mdcr_Pymt_Amt"
+      ],
+      "note": "sha256 locked on the first verified download",
+      "licence": "U.S. Government work (CMS public use file); HCPCS_Desc (AMA CPT text) dropped before use"
+    },
+    {
+      "name": "cms_ca",
+      "record": "data.cms.gov dataset version 92396110-2aed-4d63-a6a2-5d6207d46a29 (Medicare Physician & Other Practitioners - by Provider and Service), state CA, first 5000 rows",
+      "title": "Medicare Physician & Other Practitioners by Provider and Service, CA slice",
+      "url": "https://data.cms.gov/data-api/v1/dataset/92396110-2aed-4d63-a6a2-5d6207d46a29/data?filter%5BRndrng_Prvdr_State_Abrvtn%5D=CA&size=5000&offset=0",
+      "file": "cms_ca.json",
+      "format": "json",
+      "encoding": "utf-8",
+      "min_rows": 5000,
+      "expected_rows": 5000,
+      "columns": [
+        "Rndrng_NPI",
+        "Rndrng_Prvdr_Last_Org_Name",
+        "Rndrng_Prvdr_State_Abrvtn",
+        "Rndrng_Prvdr_Type",
+        "HCPCS_Cd",
+        "Place_Of_Srvc",
+        "Tot_Srvcs",
+        "Avg_Mdcr_Pymt_Amt"
+      ],
+      "note": "sha256 locked on the first verified download",
+      "licence": "U.S. Government work (CMS public use file); HCPCS_Desc (AMA CPT text) dropped before use"
+    },
+    {
+      "name": "jaffle",
+      "record": "fd7bfacae4f497ff044a6a0275268676bf1b64c3",
+      "title": "dbt-labs/jaffle-shop-classic (archived), main at fd7bfaca",
+      "url": "https://github.com/ANON-ORG/jaffle-shop-classic.git",
+      "file": "jaffle-shop-classic",
+      "format": "git",
+      "count_glob": "models/**/*.sql",
+      "min_rows": 5,
+      "expected_rows": 5,
+      "columns": [
+        "dbt_project.yml",
+        "LICENSE",
+        "models/orders.sql",
+        "models/customers.sql",
+        "seeds/raw_customers.csv",
+        "seeds/raw_orders.csv",
+        "seeds/raw_payments.csv"
+      ],
+      "licence": "Apache-2.0"
+    },
+    {
+      "name": "dacomp_de",
+      "record": "huggingface.co/datasets/DAComp/dacomp-de, dacomp-de.zip (LFS oid = sha256 below)",
+      "title": "DAComp-DE data-engineering repositories",
+      "url": "https://huggingface.co/datasets/DAComp/dacomp-de/resolve/main/dacomp-de.zip",
+      "file": "dacomp-de.zip",
+      "size": 2267093861,
+      "sha256": "2fc7b2d7ad22873c8c67beef4e154cb423c1c302491169b0a0a0b6e3f4d538a6",
+      "format": "binary",
+      "unpack": "zip",
+      "min_rows": 1,
+      "columns": [],
+      "licence": "MIT"
+    }
+  ]
+}

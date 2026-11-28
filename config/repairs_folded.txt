@@ -1,0 +1,4 @@
+# Repair commits made on an instance that the chat has folded into this harness (one per line: short sha, then a note).
+# new-paper.sh --update refuses a zip that would undo a repair commit not listed here.
+5b0666e paper/events.py: keep natural event ids unique when changes differ only in type or new name (instance repair, run faultline-20261110T005301Z)
+428bdc6 paper/lineage.py: resolve an inlined CTE through its FROM/JOIN alias (run 4, pilot S27). Superseded by Namer._cte_of_alias (v5, certificate S29): same fix, plus an alias naming different CTEs in different scopes falls back instead of taking the first match

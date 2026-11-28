@@ -1,0 +1,15 @@
+LocationID,Borough,Zone,service_zone
+1,EWR,Newark Airport,EWR
+4,Manhattan,Alphabet City,Yellow Zone
+13,Manhattan,Battery Park City,Yellow Zone
+48,Manhattan,Clinton East,Yellow Zone
+68,Manhattan,East Chelsea,Yellow Zone
+79,Manhattan,East Village,Yellow Zone
+132,Queens,JFK Airport,Airports
+138,Queens,LaGuardia Airport,Airports
+161,Manhattan,Midtown Center,Yellow Zone
+230,Manhattan,Times Sq/Theatre District,Yellow Zone
+236,Manhattan,Upper East Side North,Yellow Zone
+237,Manhattan,Upper East Side South,Yellow Zone
+264,Unknown,N/A,N/A
+265,N/A,Outside of NYC,N/A

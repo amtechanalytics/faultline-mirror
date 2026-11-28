@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pins:tlc_yellow,tlc_green,tlc_fhv,tlc_fhvhv,tlc_zones,cms_il,cms_tx,cms_ca,dacomp_de",
+    "why": "data hosts unreachable from the generation sandbox (d37ci6vzurychx.cloudfront.net, data.cms.gov, huggingface.co: proxy CONNECT 403); the sha256 of tlc_*, tlc_zones and cms_* is locked on the first verified download; checked on the instance by pilot D02, D03, D07, D09, D10"
+  },
+  {
+    "id": "paper/data.py parquet reader and TLC footer census",
+    "why": "pyarrow cannot be installed in the sandbox (PyPI unreachable) and the TLC host is unreachable; the fixture ladder reads CSV slices with the real column names; checked on the instance by pilot D07 and C10"
+  },
+  {
+    "id": "pilot/test_D07_tlc_parquet.py, test_D09_cms_slices.py, test_C10_natural.py (live-data assertions)",
+    "why": "row counts of real slices (20,000 / 5,000) and census size need the real data hosts; the fixture-mode branches of these tests passed in the sandbox"
+  },
+  {
+    "id": "pilot/test_A01_auth.py, test_A02_model_ids.py, test_A07_ratelimit.py, test_A08_cache.py (live vendors)",
+    "why": "vendor keys exist only in AWS Secrets Manager; run against the fake vendor in the sandbox, live in the pilot rung"
+  },
+  {
+    "id": "DAComp-DE port at full slice size (20,000 rows per raw table) on the 26 pipelines",
+    "why": "the 2.27 GB archive is unreachable from the sandbox; the port was measured here on a 500-row excerpt of all 50 evolution tasks supplied by anon (10 of 29 pipelines enter) and the fixture holds three real pipelines; the instance decides with the full slices, recorded in runs/shared/port_gate.json (pilot D10)"
+  }
+]

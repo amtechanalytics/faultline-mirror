@@ -1,0 +1,28 @@
+# Drives subsampling (pilot/canary) and the pre-run cost projection (one projection row per stage x model).
+# Pilot = the first event of each (wh_kind, op_family, stratum) through every stage, model and arm; canary = the
+# first 3. The maintainer stage's pilot/canary unit is (model, condition): the first broken event(s) in event order.
+pilot_per_cell: 1
+canary_per_cell: 3
+coverage_dims: [wh_kind, op_family, stratum]
+batch_poll_seconds: 60
+stages:
+  impact:                     # llm-only impact arms; the first model also runs the A/A replicate (arm rep)
+    models: [claude-haiku-5-5, claude-sonnet-5-5, gpt-6.1-sol, openai/gpt-oss-120b]
+    groups_per_model: 25      # (wh_kind x op_family x stratum) combinations
+    cells_per_model: 500      # ~450 events (<= 6 per operator and warehouse + natural stratum) + 50 replicate cells
+    avg_prefix_tokens: 10000  # instructions + the warehouse's compiled SQL, charts, catalogue (cached per warehouse)
+    avg_item_tokens: 3000     # old/new file schema, change notice, downstream element ids
+    avg_out_tokens: 4000      # adaptive thinking bills as output
+    max_prompt_tokens: 60000
+    batch: true               # batch lanes in canary/full for the batch-capable models; Groq is sync
+    cache: true
+  maintain:                   # LLM as maintainer: 120 broken events x 2 conditions (plain, report), one attempt
+    models: [claude-sonnet-5-5, gpt-6.1-sol, openai/gpt-oss-120b]
+    groups_per_model: 2
+    cells_per_model: 240
+    avg_prefix_tokens: 9000   # instructions + repository files (cached per warehouse)
+    avg_item_tokens: 7000     # change notice, build log, (protection report)
+    avg_out_tokens: 6000
+    max_prompt_tokens: 60000
+    batch: false
+    cache: true

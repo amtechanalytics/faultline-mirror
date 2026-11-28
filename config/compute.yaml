@@ -1,0 +1,6 @@
+# PostgreSQL 16 runs on the instance (installed by the harness); 8 worker databases replay events in parallel.
+instance_type: m7i.4xlarge
+gpu: false
+root_volume_gb: 200
+ami: ubuntu-24.04            # resolved at launch from the public SSM parameter
+spot: false

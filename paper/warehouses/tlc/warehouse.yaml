@@ -1,0 +1,29 @@
+# NYC TLC trip records: four providers of one entity, unioned by name, joined to zones, pivoted and aggregated.
+name: tlc
+kind: dev
+providers:
+  yellow:
+    pin: tlc_yellow
+    read: by_name
+    scope: {column: VendorID, prefix: TX}
+  green:
+    pin: tlc_green
+    read: by_name
+    scope: {column: VendorID, prefix: GR}
+  fhv:
+    pin: tlc_fhv
+    read: positional           # legacy fixed-layout feed: header ignored, columns taken by position
+    scope: null
+    protected: [dispatching_base_num, Affiliated_base_number]
+  fhvhv:
+    pin: tlc_fhvhv
+    read: by_name
+    scope: {column: hvfhs_license_num, prefix: HV}
+    protected: [dispatching_base_num, originating_base_num]
+  zones:
+    pin: tlc_zones
+    read: by_name
+    scope: null
+    keys: [LocationID]
+keys: [PULocationID, DOLocationID, PUlocationID, DOlocationID, LocationID]
+categorical: [payment_type, RatecodeID, store_and_fwd_flag, shared_request_flag, SR_Flag, Borough, service_zone]

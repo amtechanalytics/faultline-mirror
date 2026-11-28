@@ -1,0 +1,22 @@
+# CMS Medicare Physician & Other Practitioners by Provider and Service: three state feeds of one file family.
+name: cms
+kind: dev
+providers:
+  il:
+    pin: cms_il
+    read: by_name
+    scope: {column: Rndrng_Prvdr_State_Abrvtn, prefix: ST}
+    protected: [Rndrng_NPI, Rndrng_Prvdr_Last_Org_Name, Rndrng_Prvdr_First_Name, Rndrng_Prvdr_St1]
+  tx:
+    pin: cms_tx
+    read: positional
+    scope: {column: Rndrng_Prvdr_State_Abrvtn, prefix: ST}
+    protected: [Rndrng_NPI, Rndrng_Prvdr_Last_Org_Name, Rndrng_Prvdr_First_Name, Rndrng_Prvdr_St1]
+  ca:
+    pin: cms_ca
+    read: by_name
+    scope: {column: Rndrng_Prvdr_State_Abrvtn, prefix: ST}
+    protected: [Rndrng_NPI, Rndrng_Prvdr_Last_Org_Name, Rndrng_Prvdr_First_Name, Rndrng_Prvdr_St1]
+drop_columns: [HCPCS_Desc]     # AMA CPT descriptions are not redistributed
+keys: [Rndrng_NPI, HCPCS_Cd]
+categorical: [Place_Of_Srvc, Rndrng_Prvdr_Type, HCPCS_Drug_Ind, Rndrng_Prvdr_Ent_Cd]
